@@ -1,0 +1,11 @@
+stages:
+  - build
+  - deploy
+
+include:
+  - project: "ops/ci-cd"
+    ref: "main"
+    file: "ci.gitlab-ci.yml"
+  - project: "ops/ci-cd"
+    ref: "main"
+    file: "cd.gitlab-ci.yml"
