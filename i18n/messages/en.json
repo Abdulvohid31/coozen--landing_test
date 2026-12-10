@@ -1,7 +1,427 @@
 {
-  "en":"English",
-    "coozinAI": "About Coozin AI",
-    "safety": "Safety",
-    "results": "Results",
-    "faq": "FAQ"
+  "system": {
+    "notFound": {
+      "title": "Page not found",
+      "description": "It may have been removed, or the address may be mistyped.",
+      "backHome": "Back to home"
+    },
+    "error": {
+      "title": "Something went wrong",
+      "description": "Try again or go back to the home page.",
+      "retry": "Try again",
+      "backHome": "Back to home"
+    }
+  },
+  "download": {
+    "title": "Download the app",
+    "description": "Get access to all features and manage your orders right from your phone."
+  },
+  "orderDialog": {
+    "title": "To order a service, go to the Coozin app.",
+    "description": "There you can choose a provider and place your order.",
+    "confirm": "Go to the app",
+    "cancel": "Cancel"
+  },
+  "breadcrumbs": {
+    "label": "Breadcrumbs",
+    "home": "Home",
+    "services": "Services"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "services": "Services",
+    "becomePerformer": "Become a provider",
+    "about": "About us",
+    "downloadApp": "Download the app",
+    "callCenter": "Call center phone",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "footer": {
+    "navigation": "Navigation",
+    "privacy": "Privacy policy",
+    "terms": "User agreement",
+    "downloadApp": "Download the app",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "telegram": "Telegram",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address"
+  },
+  "services": {
+    "hero": {
+      "title": "Services",
+      "description": "Explore Coozin services. To choose a provider and place an order, go to the mobile app."
+    },
+    "why": {
+      "title": "Why choose Coozin?",
+      "items": {
+        "safety": {
+          "title": "Safety",
+          "description": "Choosing a provider, ordering and paying all happen inside the Coozin app."
+        },
+        "verification": {
+          "title": "Provider verification",
+          "description": "Providers are verified on the platform before they start working."
+        },
+        "training": {
+          "title": "Training",
+          "description": "Providers are trained and build their skills with Coozin Edu."
+        },
+        "qualityControl": {
+          "title": "Quality control",
+          "description": "The platform keeps track of the quality of providers’ work."
+        },
+        "reliability": {
+          "title": "Reliability",
+          "description": "Every step, from choosing a provider to payment, in one app."
+        }
+      }
+    },
+    "catalog": {
+      "title": "Service catalog",
+      "categoriesLabel": "Service categories",
+      "order": "Order service",
+      "priceFrom": "from {price, number} UZS",
+      "categories": {
+        "childcare": {
+          "title": "Childcare"
+        },
+        "cleaning": {
+          "title": "Cleaning"
+        },
+        "cooking": {
+          "title": "Cooking"
+        }
+      },
+      "items": {
+        "nanny": {
+          "title": "Nanny",
+          "description": "Childcare at home: play, walks and help with the daily routine."
+        },
+        "regularCleaning": {
+          "title": "Regular cleaning",
+          "description": "Maintenance cleaning of an apartment or house: dusting, floors, kitchen and bathroom."
+        },
+        "homeCook": {
+          "title": "Home cook",
+          "description": "Meals cooked in your home from your own menu."
+        },
+        "deepCleaning": {
+          "title": "Deep cleaning",
+          "description": "Thorough cleaning of every room, including hard-to-reach places."
+        },
+        "babysitting": {
+          "title": "Babysitting for a few hours",
+          "description": "Someone to look after your child while you are away for a few hours."
+        },
+        "mealPrep": {
+          "title": "Meals for the week",
+          "description": "Dishes cooked and portioned for several days ahead."
+        }
+      }
+    },
+    "performers": {
+      "title": "Our providers",
+      "items": {
+        "verification": {
+          "title": "Verification",
+          "description": "Every provider is verified before they start taking orders."
+        },
+        "training": {
+          "title": "Training",
+          "description": "Training helps providers work to Coozin standards."
+        },
+        "qualityControl": {
+          "title": "Quality control",
+          "description": "The quality of providers’ work is checked regularly."
+        }
+      }
+    }
+  },
+  "becomePerformer": {
+    "meta": {
+      "title": "Become a provider",
+      "description": "Become a Coozin provider: new clients, extra income, training and a flexible schedule. Apply and our call center will contact you."
+    },
+    "breadcrumb": "Become a provider",
+    "hero": {
+      "title": "Become a Coozin provider",
+      "description": "Find clients through the Coozin platform, work on a schedule that suits you and grow with us.",
+      "cta": "Become a provider"
+    },
+    "offers": {
+      "title": "What we offer",
+      "items": {
+        "clients": "Finding clients",
+        "income": "Extra income",
+        "training": "Training",
+        "support": "Support",
+        "schedule": "Flexible schedule"
+      }
+    },
+    "steps": {
+      "title": "How to join",
+      "items": {
+        "application": "Application",
+        "verification": "Verification",
+        "training": "Training",
+        "start": "Start working"
+      }
+    },
+    "testimonials": {
+      "title": "Reviews from our providers"
+    },
+    "apply": {
+      "title": "Application to join",
+      "fields": {
+        "fullName": "Full name",
+        "age": "Age",
+        "region": "Region of residence",
+        "phone": "Phone number",
+        "consent": "I agree to the processing of my personal data"
+      },
+      "submit": "Submit",
+      "success": "Application sent. Our call center will contact you."
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About us",
+      "description": "About Coozin: the mission, goals and social impact of the service platform."
+    },
+    "title": "About us",
+    "history": {
+      "title": "Coozin’s story",
+      "paragraphs": []
+    },
+    "mission": {
+      "title": "Mission and goals",
+      "paragraphs": [
+        "Coozin was created to make household services clear and accessible: clients quickly find a verified provider, and providers find new clients and extra income.",
+        "Our goal is to bring services together on one platform, where safety, provider verification, training and quality control build trust on both sides."
+      ]
+    },
+    "achievements": {
+      "title": "Achievements",
+      "paragraphs": []
+    },
+    "geography": {
+      "title": "Geography",
+      "confirmedTitle": "Where we work today",
+      "confirmed": [],
+      "plannedTitle": "Expansion plans",
+      "planned": []
+    },
+    "impact": {
+      "title": "Social impact",
+      "paragraphs": [
+        "Coozin helps people find work and earn extra income on a schedule that suits them.",
+        "Through Coozin Edu, providers gain new knowledge and professional skills, and clients get useful information and recommendations."
+      ]
+    },
+    "partners": {
+      "title": "Partners and donors"
+    }
+  },
+  "privacy": {
+    "meta": {
+      "title": "Privacy policy"
+    },
+    "title": "Privacy policy",
+    "sections": [
+      {
+        "heading": "General provisions",
+        "paragraphs": [
+          "This policy describes what personal data the Coozin.uz website receives, what it is used for and how it is protected. By submitting forms on the website, you agree to this policy."
+        ]
+      },
+      {
+        "heading": "What data we receive",
+        "paragraphs": [
+          "Through the provider application form: your full name, age, region of residence and phone number.",
+          "Through the feedback form: the text of your comment and, if you choose, your email address.",
+          "Automatically: anonymised information about visits to the website and cookies of the Google Analytics 4 web analytics service, if it is enabled."
+        ]
+      },
+      {
+        "heading": "How we use the data",
+        "paragraphs": [
+          "Provider applications are passed to the Coozin call center so that it can contact the candidate and advise them on the terms of cooperation.",
+          "Comments help us improve the service. If you leave an email address, we may reply to you.",
+          "Analytics data helps us understand how visitors use the website."
+        ]
+      },
+      {
+        "heading": "Who can access the data",
+        "paragraphs": [
+          "Form data is available only to the responsible Coozin staff. Comments are not published, and personal data is not sold to third parties."
+        ]
+      },
+      {
+        "heading": "Storage and protection",
+        "paragraphs": [
+          "Data is transmitted over a secure connection (HTTPS). We keep it no longer than necessary for the purposes above and take measures to protect it."
+        ]
+      },
+      {
+        "heading": "Your rights",
+        "paragraphs": [
+          "You can ask what data we hold about you, or ask us to correct or delete it, using the contact details on the website."
+        ]
+      },
+      {
+        "heading": "Changes to this policy",
+        "paragraphs": [
+          "We may update this policy. The current version is always published on this page."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "meta": {
+      "title": "User agreement"
+    },
+    "title": "User agreement",
+    "sections": [
+      {
+        "heading": "General provisions",
+        "paragraphs": [
+          "This agreement governs the use of the Coozin.uz website. By using the website, you accept its terms."
+        ]
+      },
+      {
+        "heading": "Purpose of the website",
+        "paragraphs": [
+          "The website is for information: it introduces the Coozin platform, its services and the terms of cooperation.",
+          "Choosing a provider, ordering and paying for services take place in the Coozin mobile app and are governed by its rules."
+        ]
+      },
+      {
+        "heading": "Applications and enquiries",
+        "paragraphs": [
+          "By submitting a form, you confirm that the information you provided is accurate. Submitting an application does not create a contract: the Coozin call center will explain the terms of cooperation."
+        ]
+      },
+      {
+        "heading": "Information on the website",
+        "paragraphs": [
+          "Service descriptions and prices are for reference only. The final terms of an order are set in the Coozin app."
+        ]
+      },
+      {
+        "heading": "Website materials",
+        "paragraphs": [
+          "Texts, images, logos and other materials on the website belong to Coozin or are used with the permission of their owners. They may not be copied without Coozin’s consent."
+        ]
+      },
+      {
+        "heading": "Links to third-party resources",
+        "paragraphs": [
+          "The website may contain links to the App Store, Google Play, Coozin Edu and other resources. They are governed by the rules of their owners."
+        ]
+      },
+      {
+        "heading": "Limitation of liability",
+        "paragraphs": [
+          "We strive to keep the website running and its information up to date, but we do not guarantee uninterrupted operation."
+        ]
+      },
+      {
+        "heading": "Changes to this agreement",
+        "paragraphs": [
+          "Coozin may change the terms of this agreement. The current version is always published on this page."
+        ]
+      }
+    ]
+  },
+  "home": {
+    "meta": {
+      "description": "Coozin is a service platform. Explore our services and popular offers, then choose a provider and place your order in the Coozin mobile app."
+    },
+    "hero": {
+      "title": "A service that finds everything for you",
+      "description": "Coozin connects clients with verified providers. Explore services on the website, then choose a provider and place your order in the mobile app.",
+      "cta": "Download the app"
+    },
+    "directions": {
+      "services": {
+        "title": "Services",
+        "description": "The service catalog and the platform’s benefits for clients."
+      },
+      "performer": {
+        "title": "Become a provider",
+        "description": "Ways to work with us and an application to join, for providers."
+      }
+    },
+    "popular": {
+      "title": "Popular services",
+      "viewAll": "View all services"
+    },
+    "stats": {
+      "title": "Coozin in numbers"
+    },
+    "videos": {
+      "play": "Play video: {title}",
+      "items": {
+        "becomePerformer": {
+          "title": "How to become a provider"
+        },
+        "useApp": {
+          "title": "How to use the platform"
+        },
+        "presentation": {
+          "title": "Coozin presentation video"
+        }
+      }
+    },
+    "edu": {
+      "title": "Coozin Edu",
+      "description": "Coozin Edu is Coozin’s learning platform. Providers gain new knowledge and improve their skills here, and clients find useful tips and recommendations.",
+      "cta": "Go to learning",
+      "performers": {
+        "title": "For providers",
+        "description": "New knowledge and stronger professional skills."
+      },
+      "clients": {
+        "title": "For clients",
+        "description": "Useful information and recommendations."
+      }
+    },
+    "about": {
+      "title": "About us",
+      "description": "Why Coozin was created, what the platform does and who we work with."
+    },
+    "partners": {
+      "title": "Donors and partners"
+    },
+    "feedback": {
+      "title": "Feedback",
+      "fields": {
+        "comment": "Your comment",
+        "email": "Email"
+      },
+      "submit": "Send",
+      "success": "Thank you! Your comment has been sent."
+    }
+  },
+  "validation": {
+    "required": "This field is required",
+    "tooLong": "The value is too long",
+    "email": "Enter a valid email",
+    "phone": "Enter the number in the format +998 XX XXX XX XX",
+    "age": "Enter your age in digits",
+    "consent": "Your consent is required"
+  },
+  "leadForm": {
+    "errors": {
+      "invalid": "Please check the fields.",
+      "tooFast": "The form was submitted too quickly. Please try again.",
+      "rateLimited": "Too many attempts. Please try again later.",
+      "deliveryFailed": "Could not send. Please try again later."
+    }
   }
+}

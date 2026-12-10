@@ -1,111 +1,67 @@
-"use client";
-import Link from "next/link";
-import Container from "../ui-costom/container";
-import { Button } from "../ui/button";
+import { Phone } from "lucide-react";
 import { useTranslations } from "next-intl";
-import LanguageSwitcher from "../ui-costom/languageSwitcher.tsx";
-import { ChevronRight, Menu, X } from "lucide-react";
-import { useScroll, motion } from "framer-motion";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuGroup,
-  DropdownMenuItem,
-  DropdownMenuShortcut,
-  DropdownMenuTrigger,
-} from "../ui/dropdown-menu";
-import { useRouter } from "next/navigation";
 
-const navbarMenu = [
-  {
-    title: "coozinAI",
-    href: "/#coozinAI",
-  },
-  {
-    title: "safety",
-    href: "/#safety",
-  },
-  {
-    title: "results",
-    href: "/#results",
-  },
-  {
-    title: "faq",
-    href: "/#faq",
-  },
-];
+import Container from "@/components/ui-costom/container";
+import { LanguageSwitcher } from "@/components/ui-costom/LanguageSwitcher";
+import { Link } from "@/i18n/navigation";
+import { siteConfig } from "@/lib/site-config";
+
+import { DownloadAppButton } from "./DownloadAppButton";
+import { MobileMenu } from "./MobileMenu";
+import { NAV_ITEMS, telHref } from "./nav-items";
+import { NavLinks } from "./NavLinks";
 
 export default function Navbar() {
-  const t = useTranslations();
-  const { scrollYProgress } = useScroll();
-  const router = useRouter();
+  const t = useTranslations("nav");
+  const items = NAV_ITEMS.map((item) => ({
+    href: item.href,
+    label: t(item.key),
+  }));
+  const phone = siteConfig.contactPhone
+    ? {
+        label: t("callCenter"),
+        number: siteConfig.contactPhone,
+        href: telHref(siteConfig.contactPhone),
+      }
+    : undefined;
+
   return (
-    <header className="w-full sticky top-0 z-100 bg-background border-border border py-5">
-      <motion.div
-        id="scroll-indicator"
-        style={{
-          scaleX: scrollYProgress,
-          position: "fixed",
-          zIndex: 1000,
-          top: 0,
-          left: 0,
-          right: 0,
-          height: 5,
-          originX: 0,
-          backgroundColor: "#fb6b23",
-        }}
-      />
-      <Container className="flex items-center  gap-6">
+    <header className="sticky top-0 z-40 w-full border-b border-border bg-background py-4">
+      <Container className="flex items-center gap-4 xl:gap-6">
         <Link
-          href={"/"}
-          className="text-primary text-[24px] mr-auto md:mr-0   cursor-pointer font-semibold"
+          href="/"
+          className="mr-auto rounded-md text-2xl font-semibold text-primary outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 lg:mr-0"
         >
-          coozin
+          {siteConfig.name}
         </Link>
-        <div className=" md:flex hidden items-center mx-auto gap-6">
-          {navbarMenu.map((item, index) => {
-            return (
-              <Link
-                key={index}
-                href={item.href}
-                className="text-[14px] font-medium text-foreground"
-              >
-                {t(item.title)}
-              </Link>
-            );
-          })}
-        </div>
+        <nav aria-label={t("label")} className="mx-auto hidden lg:block">
+          <NavLinks items={items} className="flex items-center gap-6" />
+        </nav>
         <LanguageSwitcher />
-        <Button className="md:inline-block  hidden">{t("contact")}</Button>
-        <DropdownMenu>
-          <DropdownMenuTrigger asChild>
-            <Menu className="inline-block md:hidden" />
-          </DropdownMenuTrigger>
-          <DropdownMenuContent
-            className="mt-8 mx-auto mr-2 p-4 w-[365px]"
-            align="start"
+        {phone && (
+          <a
+            href={phone.href}
+            aria-label={`${phone.label}: ${phone.number}`}
+            className="hidden items-center gap-2 rounded-md text-sm font-semibold text-foreground outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 xl:inline-flex"
           >
-            <div className="flex justify-end">
-              <DropdownMenuItem className="inline-block ml-auto p-2">
-                <X className="cursor-pointer text-black" size={18} />
-              </DropdownMenuItem>
-            </div>
-            <DropdownMenuGroup>
-              {navbarMenu?.map((item, index) => (
-                <DropdownMenuItem
-                  onClick={() => router.push(item?.href)}
-                  key={index}
-                >
-                  {t(item?.title)}
-                  <DropdownMenuShortcut>
-                    <ChevronRight />
-                  </DropdownMenuShortcut>
-                </DropdownMenuItem>
-              ))}
-            </DropdownMenuGroup>
-            <Button className="ml-3 mt-6">{t("contact")}</Button>
-          </DropdownMenuContent>
-        </DropdownMenu>
+            <Phone aria-hidden className="size-5 text-primary" />
+            {phone.number}
+          </a>
+        )}
+        <DownloadAppButton
+          label={t("downloadApp")}
+          location="header"
+          className="hidden lg:inline-flex"
+        />
+        <MobileMenu
+          items={items}
+          navLabel={t("label")}
+          title={t("menu")}
+          openLabel={t("openMenu")}
+          closeLabel={t("closeMenu")}
+          downloadLabel={t("downloadApp")}
+          phone={phone}
+        />
       </Container>
     </header>
   );

@@ -1,0 +1,427 @@
+{
+  "system": {
+    "notFound": {
+      "title": "Sahifa topilmadi",
+      "description": "Ehtimol, u o‘chirilgan yoki manzil xato kiritilgan.",
+      "backHome": "Bosh sahifaga"
+    },
+    "error": {
+      "title": "Nimadir xato ketdi",
+      "description": "Qayta urinib ko‘ring yoki bosh sahifaga qayting.",
+      "retry": "Qayta urinish",
+      "backHome": "Bosh sahifaga"
+    }
+  },
+  "download": {
+    "title": "Ilovani yuklab oling",
+    "description": "Barcha imkoniyatlardan foydalaning va buyurtmalaringizni to‘g‘ridan-to‘g‘ri telefoningizdan boshqaring."
+  },
+  "orderDialog": {
+    "title": "Xizmatga buyurtma berish uchun Coozin ilovasiga o‘ting.",
+    "description": "U yerda ijrochini tanlab, buyurtmani rasmiylashtirishingiz mumkin.",
+    "confirm": "Ilovaga o‘tish",
+    "cancel": "Bekor qilish"
+  },
+  "breadcrumbs": {
+    "label": "Navigatsiya zanjiri",
+    "home": "Bosh sahifa",
+    "services": "Xizmatlar"
+  },
+  "nav": {
+    "label": "Asosiy navigatsiya",
+    "home": "Bosh sahifa",
+    "services": "Xizmatlar",
+    "becomePerformer": "Ijrochi bo‘lish",
+    "about": "Biz haqimizda",
+    "downloadApp": "Ilovani yuklab olish",
+    "callCenter": "Call-markaz telefoni",
+    "menu": "Menyu",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish"
+  },
+  "footer": {
+    "navigation": "Navigatsiya",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanuvchi shartnomasi",
+    "downloadApp": "Ilovani yuklab olish",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "telegram": "Telegram",
+    "email": "Elektron pochta",
+    "phone": "Telefon",
+    "address": "Manzil"
+  },
+  "services": {
+    "hero": {
+      "title": "Xizmatlar",
+      "description": "Coozin xizmatlari bilan tanishing. Ijrochini tanlash va buyurtma berish uchun mobil ilovaga o‘ting."
+    },
+    "why": {
+      "title": "Nega aynan Coozin?",
+      "items": {
+        "safety": {
+          "title": "Xavfsizlik",
+          "description": "Ijrochini tanlash, buyurtma va to‘lov Coozin ilovasi ichida amalga oshiriladi."
+        },
+        "verification": {
+          "title": "Ijrochilarni tekshirish",
+          "description": "Ijrochilar ishni boshlashdan oldin platformada tekshiruvdan o‘tadi."
+        },
+        "training": {
+          "title": "O‘qitish",
+          "description": "Ijrochilar Coozin Edu’da o‘qiydi va malakasini oshiradi."
+        },
+        "qualityControl": {
+          "title": "Sifat nazorati",
+          "description": "Platforma ijrochilar ishining sifatini kuzatib boradi."
+        },
+        "reliability": {
+          "title": "Ishonchlilik",
+          "description": "Ijrochini tanlashdan to‘lovgacha bo‘lgan barcha bosqichlar bitta ilovada."
+        }
+      }
+    },
+    "catalog": {
+      "title": "Xizmatlar katalogi",
+      "categoriesLabel": "Xizmat toifalari",
+      "order": "Xizmatga buyurtma berish",
+      "priceFrom": "{price, number} so‘mdan",
+      "categories": {
+        "childcare": {
+          "title": "Bolalarga qarash"
+        },
+        "cleaning": {
+          "title": "Tozalash"
+        },
+        "cooking": {
+          "title": "Ovqat tayyorlash"
+        }
+      },
+      "items": {
+        "nanny": {
+          "title": "Bola uchun enaga",
+          "description": "Uyda bolaga qarash: o‘yinlar, sayr va kun tartibiga yordam."
+        },
+        "regularCleaning": {
+          "title": "Muntazam tozalash",
+          "description": "Kvartira yoki uyni muntazam tozalash: chang, pol, oshxona va sanuzel."
+        },
+        "homeCook": {
+          "title": "Uy oshpazi",
+          "description": "Sizning menyuingiz bo‘yicha uyingizda taomlar tayyorlash."
+        },
+        "deepCleaning": {
+          "title": "Umumiy tozalash",
+          "description": "Barcha xonalarni, shu jumladan borish qiyin joylarni puxta tozalash."
+        },
+        "babysitting": {
+          "title": "Bir necha soatlik enaga",
+          "description": "Bir necha soatga chiqib ketishingiz kerak bo‘lganda bolaga qarash."
+        },
+        "mealPrep": {
+          "title": "Bir haftalik ovqat",
+          "description": "Bir necha kun oldindan taomlarni tayyorlash va porsiyalarga bo‘lish."
+        }
+      }
+    },
+    "performers": {
+      "title": "Bizning ijrochilar",
+      "items": {
+        "verification": {
+          "title": "Tekshiruv",
+          "description": "Har bir ijrochi buyurtma qabul qilishni boshlashdan oldin tekshiruvdan o‘tadi."
+        },
+        "training": {
+          "title": "O‘qitish",
+          "description": "O‘qitish ijrochilarga Coozin standartlari bo‘yicha ishlashga yordam beradi."
+        },
+        "qualityControl": {
+          "title": "Sifat nazorati",
+          "description": "Ijrochilar ishining sifati muntazam nazorat qilinadi."
+        }
+      }
+    }
+  },
+  "becomePerformer": {
+    "meta": {
+      "title": "Ijrochi bo‘lish",
+      "description": "Coozin ijrochisi bo‘ling: mijozlar, qo‘shimcha daromad, o‘qitish va moslashuvchan ish jadvali. Ariza qoldiring — call-markaz siz bilan bog‘lanadi."
+    },
+    "breadcrumb": "Ijrochi bo‘lish",
+    "hero": {
+      "title": "Coozin ijrochisi bo‘ling",
+      "description": "Coozin platformasi orqali mijozlar toping, o‘zingizga qulay jadvalda ishlang va biz bilan birga rivojlaning.",
+      "cta": "Ijrochi bo‘lish"
+    },
+    "offers": {
+      "title": "Biz nimalarni taklif qilamiz",
+      "items": {
+        "clients": "Mijozlar topish",
+        "income": "Qo‘shimcha daromad",
+        "training": "O‘qitish",
+        "support": "Qo‘llab-quvvatlash",
+        "schedule": "Moslashuvchan ish jadvali"
+      }
+    },
+    "steps": {
+      "title": "Ulanish bosqichlari",
+      "items": {
+        "application": "Ariza",
+        "verification": "Tekshiruv",
+        "training": "O‘qitish",
+        "start": "Ishni boshlash"
+      }
+    },
+    "testimonials": {
+      "title": "Faol ijrochilarning fikrlari"
+    },
+    "apply": {
+      "title": "Ulanish uchun ariza",
+      "fields": {
+        "fullName": "F.I.Sh.",
+        "age": "Yosh",
+        "region": "Yashash hududi",
+        "phone": "Telefon raqami",
+        "consent": "Shaxsiy ma’lumotlarimni qayta ishlashga roziman"
+      },
+      "submit": "Yuborish",
+      "success": "Ariza yuborildi. Call-markaz siz bilan bog‘lanadi."
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "Biz haqimizda",
+      "description": "Coozin haqida: xizmatlar platformasining missiyasi, maqsadlari va ijtimoiy ahamiyati."
+    },
+    "title": "Biz haqimizda",
+    "history": {
+      "title": "Coozin tarixi",
+      "paragraphs": []
+    },
+    "mission": {
+      "title": "Missiya va maqsadlar",
+      "paragraphs": [
+        "Coozin maishiy xizmatlarni tushunarli va qulay qilish uchun yaratilgan: mijoz tekshirilgan ijrochini tez topadi, ijrochi esa yangi mijozlar va qo‘shimcha daromad topadi.",
+        "Maqsadimiz — xizmatlarni bitta platformada birlashtirish. Unda xavfsizlik, ijrochilarni tekshirish, o‘qitish va sifat nazorati ikki tomonning ishonchini mustahkamlaydi."
+      ]
+    },
+    "achievements": {
+      "title": "Yutuqlar",
+      "paragraphs": []
+    },
+    "geography": {
+      "title": "Geografiya",
+      "confirmedTitle": "Hozirgi faoliyat geografiyasi",
+      "confirmed": [],
+      "plannedTitle": "Kengayish rejalari",
+      "planned": []
+    },
+    "impact": {
+      "title": "Ijtimoiy ahamiyati",
+      "paragraphs": [
+        "Coozin odamlarga ish topish va o‘zlariga qulay jadvalda qo‘shimcha daromad olishga yordam beradi.",
+        "Coozin Edu orqali ijrochilar yangi bilim va kasbiy ko‘nikmalarga ega bo‘ladi, mijozlar esa foydali ma’lumot va tavsiyalar oladi."
+      ]
+    },
+    "partners": {
+      "title": "Hamkorlar va donorlar"
+    }
+  },
+  "privacy": {
+    "meta": {
+      "title": "Maxfiylik siyosati"
+    },
+    "title": "Maxfiylik siyosati",
+    "sections": [
+      {
+        "heading": "Umumiy qoidalar",
+        "paragraphs": [
+          "Ushbu siyosat Coozin.uz sayti qanday shaxsiy ma’lumotlarni olishi, ulardan nima maqsadda foydalanishi va ularni qanday himoya qilishini tavsiflaydi. Saytdagi formalarni yuborish orqali siz ushbu siyosat shartlariga rozilik bildirasiz."
+        ]
+      },
+      {
+        "heading": "Qanday ma’lumotlarni olamiz",
+        "paragraphs": [
+          "Ijrochi arizasi formasi orqali: familiya, ism va otasining ismi, yosh, yashash hududi va telefon raqami.",
+          "Fikr-mulohaza formasi orqali: izoh matni va, xohishingizga ko‘ra, elektron pochta manzili.",
+          "Avtomatik ravishda: saytga tashriflar haqidagi anonim ma’lumotlar va Google Analytics 4 veb-analitika xizmatining cookie-fayllari (agar u ulangan bo‘lsa)."
+        ]
+      },
+      {
+        "heading": "Ma’lumotlardan nima uchun foydalanamiz",
+        "paragraphs": [
+          "Ijrochilar arizalari nomzod bilan bog‘lanish va unga hamkorlik shartlari bo‘yicha maslahat berish uchun Coozin call-markaziga yuboriladi.",
+          "Izohlar xizmatni yaxshilashga yordam beradi. Agar e-mail ko‘rsatgan bo‘lsangiz, murojaatingizga javob berishimiz mumkin.",
+          "Analitika ma’lumotlari tashrif buyuruvchilar saytdan qanday foydalanishini tushunishga yordam beradi."
+        ]
+      },
+      {
+        "heading": "Ma’lumotlardan kim foydalana oladi",
+        "paragraphs": [
+          "Formalar ma’lumotlari faqat Coozinning mas’ul xodimlariga ochiq. Izohlar e’lon qilinmaydi, shaxsiy ma’lumotlar uchinchi shaxslarga sotilmaydi."
+        ]
+      },
+      {
+        "heading": "Saqlash va himoya",
+        "paragraphs": [
+          "Ma’lumotlar himoyalangan ulanish (HTTPS) orqali uzatiladi. Biz ularni ko‘rsatilgan maqsadlar uchun zarur bo‘lgan muddatdan ortiq saqlamaymiz va ularni himoya qilish choralarini ko‘ramiz."
+        ]
+      },
+      {
+        "heading": "Sizning huquqlaringiz",
+        "paragraphs": [
+          "Saytda ko‘rsatilgan aloqa ma’lumotlari orqali murojaat qilib, ma’lumotlaringiz haqida axborot so‘rashingiz, ularni tuzatish yoki o‘chirishni talab qilishingiz mumkin."
+        ]
+      },
+      {
+        "heading": "Siyosatdagi o‘zgarishlar",
+        "paragraphs": [
+          "Biz ushbu siyosatni yangilashimiz mumkin. Amaldagi tahriri doimo shu sahifada e’lon qilinadi."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "meta": {
+      "title": "Foydalanuvchi shartnomasi"
+    },
+    "title": "Foydalanuvchi shartnomasi",
+    "sections": [
+      {
+        "heading": "Umumiy qoidalar",
+        "paragraphs": [
+          "Ushbu shartnoma Coozin.uz saytidan foydalanishni tartibga soladi. Saytdan foydalanish orqali siz uning shartlarini qabul qilasiz."
+        ]
+      },
+      {
+        "heading": "Saytning vazifasi",
+        "paragraphs": [
+          "Sayt axborot xarakteriga ega: u Coozin platformasi, uning xizmatlari va hamkorlik shartlari bilan tanishtiradi.",
+          "Ijrochini tanlash, xizmatlarga buyurtma berish va to‘lov Coozin mobil ilovasida amalga oshiriladi va uning qoidalari bilan tartibga solinadi."
+        ]
+      },
+      {
+        "heading": "Arizalar va murojaatlar",
+        "paragraphs": [
+          "Formani yuborish orqali siz to‘g‘ri ma’lumot ko‘rsatganingizni tasdiqlaysiz. Ariza yuborish shartnoma tuzilganini anglatmaydi: hamkorlik shartlarini Coozin call-markazi ma’lum qiladi."
+        ]
+      },
+      {
+        "heading": "Saytdagi ma’lumotlar",
+        "paragraphs": [
+          "Xizmatlar tavsifi va narxlar ma’lumot uchun berilgan. Buyurtmaning yakuniy shartlari Coozin ilovasida belgilanadi."
+        ]
+      },
+      {
+        "heading": "Sayt materiallari",
+        "paragraphs": [
+          "Saytdagi matnlar, tasvirlar, logotiplar va boshqa materiallar Coozinga tegishli yoki huquq egalarining ruxsati bilan foydalaniladi. Ularni Coozin roziligisiz nusxalash taqiqlanadi."
+        ]
+      },
+      {
+        "heading": "Uchinchi tomon resurslariga havolalar",
+        "paragraphs": [
+          "Saytda App Store, Google Play, Coozin Edu va boshqa resurslarga havolalar bo‘lishi mumkin. Ularning ishi egalarining qoidalari bilan tartibga solinadi."
+        ]
+      },
+      {
+        "heading": "Javobgarlikni cheklash",
+        "paragraphs": [
+          "Biz sayt ishlashini va ma’lumotlarning dolzarbligini ta’minlashga harakat qilamiz, ammo uning uzluksiz ishlashini kafolatlamaymiz."
+        ]
+      },
+      {
+        "heading": "Shartnomadagi o‘zgarishlar",
+        "paragraphs": [
+          "Coozin shartnoma shartlarini o‘zgartirishi mumkin. Amaldagi tahriri doimo shu sahifada e’lon qilinadi."
+        ]
+      }
+    ]
+  },
+  "home": {
+    "meta": {
+      "description": "Coozin — xizmatlar platformasi. Yo‘nalishlar va ommabop xizmatlar bilan tanishing, ijrochini esa Coozin mobil ilovasida tanlab, buyurtma bering."
+    },
+    "hero": {
+      "title": "Siz uchun hammasini topadigan servis",
+      "description": "Coozin mijozlarni tekshirilgan ijrochilar bilan bog‘laydi. Xizmatlar bilan saytda tanishing, ijrochini esa mobil ilovada tanlab, buyurtma bering.",
+      "cta": "Ilovani yuklab olish"
+    },
+    "directions": {
+      "services": {
+        "title": "Xizmatlar",
+        "description": "Mijozlar uchun xizmatlar katalogi va platforma afzalliklari."
+      },
+      "performer": {
+        "title": "Ijrochi bo‘lish",
+        "description": "Ijrochilar uchun hamkorlik imkoniyatlari va ulanish uchun ariza."
+      }
+    },
+    "popular": {
+      "title": "Ommabop xizmatlar",
+      "viewAll": "Barcha xizmatlar"
+    },
+    "stats": {
+      "title": "Coozin raqamlarda"
+    },
+    "videos": {
+      "play": "Videoni ko‘rish: {title}",
+      "items": {
+        "becomePerformer": {
+          "title": "Qanday qilib ijrochi bo‘lish mumkin"
+        },
+        "useApp": {
+          "title": "Platformadan qanday foydalanish kerak"
+        },
+        "presentation": {
+          "title": "Coozin taqdimot videosi"
+        }
+      }
+    },
+    "edu": {
+      "title": "Coozin Edu",
+      "description": "Coozin Edu — Coozinning ta’lim platformasi. Bu yerda ijrochilar yangi bilimlar oladi va malakasini oshiradi, mijozlar esa foydali maslahat va tavsiyalar topadi.",
+      "cta": "O‘qishga o‘tish",
+      "performers": {
+        "title": "Ijrochilar uchun",
+        "description": "Yangi bilimlar va kasbiy ko‘nikmalarni oshirish."
+      },
+      "clients": {
+        "title": "Mijozlar uchun",
+        "description": "Foydali ma’lumotlar va tavsiyalar."
+      }
+    },
+    "about": {
+      "title": "Biz haqimizda",
+      "description": "Coozin nima uchun yaratilgan, platforma qanday vazifani hal qiladi va biz kim bilan ishlaymiz."
+    },
+    "partners": {
+      "title": "Donorlar va hamkorlar"
+    },
+    "feedback": {
+      "title": "Fikr-mulohaza",
+      "fields": {
+        "comment": "Izohingiz",
+        "email": "E-mail"
+      },
+      "submit": "Yuborish",
+      "success": "Rahmat! Izohingiz yuborildi."
+    }
+  },
+  "validation": {
+    "required": "Majburiy maydon",
+    "tooLong": "Qiymat juda uzun",
+    "email": "To‘g‘ri e-mail kiriting",
+    "phone": "Raqamni +998 XX XXX XX XX formatida kiriting",
+    "age": "Yoshingizni raqamlarda kiriting",
+    "consent": "Roziligingiz talab qilinadi"
+  },
+  "leadForm": {
+    "errors": {
+      "invalid": "Maydonlar to‘g‘ri to‘ldirilganini tekshiring.",
+      "tooFast": "Forma juda tez yuborildi. Qayta urinib ko‘ring.",
+      "rateLimited": "Urinishlar soni juda ko‘p. Keyinroq qayta urinib ko‘ring.",
+      "deliveryFailed": "Yuborib bo‘lmadi. Keyinroq qayta urinib ko‘ring."
+    }
+  }
+}

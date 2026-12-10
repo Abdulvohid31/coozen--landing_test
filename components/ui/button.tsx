@@ -55,8 +55,14 @@ function Button({
       disabled={!!props.isloading}
       {...props}
     >
-      {props.isloading ? <Loader className="animate-spin" /> : null}
-      {props.children}
+      {asChild ? (
+        props.children
+      ) : (
+        <>
+          {props.isloading ? <Loader className="animate-spin" /> : null}
+          {props.children}
+        </>
+      )}
     </Comp>
   );
 }

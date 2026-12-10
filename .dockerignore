@@ -1,0 +1,15 @@
+.git
+.claude
+.husky
+.gitlab-ci.yml
+.next
+node_modules
+docs
+*.md
+Dockerfile
+.dockerignore
+Makefile
+.env*
+!.env.example
+*.tsbuildinfo
+npm-debug.log*
