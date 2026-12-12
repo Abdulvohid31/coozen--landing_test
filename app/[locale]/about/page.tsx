@@ -4,6 +4,10 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import AboutContentSection from "@/components/sections/AboutContentSection";
 import AboutHeroSection from "@/components/sections/AboutHeroSection";
 import AboutPartnersSection from "@/components/sections/AboutPartnersSection";
+import DirectionsSection from "@/components/sections/DirectionsSection";
+import EduSection from "@/components/sections/EduSection";
+import FeedbackSection from "@/components/sections/FeedbackSection";
+import WhyCoozinSection from "@/components/sections/WhyCoozinSection";
 import Footer from "@/components/shared/footer";
 import Navbar from "@/components/shared/navbar";
 import { isLocale, type LocaleParams } from "@/i18n/routing";
@@ -36,7 +40,11 @@ export default async function AboutPage({ params }: LocaleParams) {
       <main>
         <AboutHeroSection />
         <AboutContentSection />
+        <WhyCoozinSection />
+        <DirectionsSection />
+        <EduSection />
         <AboutPartnersSection />
+        <FeedbackSection />
       </main>
       <Footer />
     </>
