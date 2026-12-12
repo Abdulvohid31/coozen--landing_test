@@ -121,6 +121,18 @@
         "mealPrep": {
           "title": "Bir haftalik ovqat",
           "description": "Bir necha kun oldindan taomlarni tayyorlash va porsiyalarga bo‘lish."
+        },
+        "homeworkHelp": {
+          "title": "Darslarga yordam",
+          "description": "Bolaga uy vazifasini bajarishda va darslarga tayyorlanishda yordam."
+        },
+        "windowCleaning": {
+          "title": "Oynalarni yuvish",
+          "description": "Kvartira yoki uy ichidagi oynalar, romlar va deraza tokchalarini yuvish."
+        },
+        "festiveMenu": {
+          "title": "Bayram menyusi",
+          "description": "Oilaviy bayram yoki mehmonlar uchun taomlar tayyorlash."
         }
       }
     },

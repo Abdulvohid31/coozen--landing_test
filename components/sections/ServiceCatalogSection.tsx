@@ -53,11 +53,7 @@ export default function ServiceCatalogSection() {
             <h3 className="text-xl font-semibold text-foreground">
               {t(categoryTitleKey(category.id))}
             </h3>
-            <Reveal
-              as="ul"
-              stagger
-              className="grid gap-6 md:grid-cols-2 xl:grid-cols-3"
-            >
+            <Reveal as="ul" stagger className="grid gap-6 md:grid-cols-3">
               {services.map((service) => (
                 <li key={service.slug}>
                   <Tilt>

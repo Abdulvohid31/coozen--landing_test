@@ -13,6 +13,7 @@ import FloatingTiles, {
 } from "@/components/card/FloatingTiles";
 import { buttonVariants } from "@/components/ui/button";
 import Container from "@/components/ui-costom/container";
+import { IconTile } from "@/components/ui-costom/IconTile";
 import { Reveal } from "@/components/ui-costom/Reveal";
 import { TrackedLink } from "@/components/ui-costom/TrackedLink";
 import { siteConfig } from "@/lib/site-config";
@@ -62,14 +63,12 @@ export default function EduSection() {
               {AUDIENCES.map(({ id, icon: Icon }) => (
                 <li
                   key={id}
+                  data-icon-host
                   className="flex flex-col gap-3 rounded-xl border border-border bg-card p-6"
                 >
-                  <span
-                    aria-hidden="true"
-                    className="tile-accent flex size-10 items-center justify-center"
-                  >
+                  <IconTile className="tile-accent flex size-10 items-center justify-center">
                     <Icon className="size-5" />
-                  </span>
+                  </IconTile>
                   <h3 className="text-lg font-semibold text-foreground">
                     {t(`${id}.title`)}
                   </h3>

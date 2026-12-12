@@ -2,6 +2,7 @@ import { ArrowRight, BriefcaseBusiness, LayoutGrid } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import Container from "@/components/ui-costom/container";
+import { IconTile } from "@/components/ui-costom/IconTile";
 import { Reveal } from "@/components/ui-costom/Reveal";
 import { Tilt } from "@/components/ui-costom/Tilt";
 import { Link } from "@/i18n/navigation";
@@ -29,21 +30,21 @@ export default function DirectionsSection() {
               <Tilt>
                 <Link
                   href={href}
+                  data-icon-host
                   className="group relative isolate flex h-full flex-wrap items-center gap-4 overflow-hidden sm:flex-nowrap sm:gap-6 rounded-xl border border-border bg-card p-6 transition-[border-color,box-shadow] hover:border-primary hover:shadow-lg focus-visible:ring-[3px] focus-visible:ring-ring/50 focus-visible:outline-none md:p-8"
                 >
                   <span
                     aria-hidden="true"
                     className="absolute inset-0 -z-10 bg-dot-grid mask-fade-edges opacity-0 transition-opacity group-hover:opacity-100"
                   />
-                  <span
-                    aria-hidden="true"
+                  <IconTile
                     className={cn(
                       "flex size-14 shrink-0 items-center justify-center transition-transform duration-500 group-hover:-rotate-6 group-hover:scale-110 md:size-20",
                       tone,
                     )}
                   >
                     <Icon className="size-7 md:size-10" />
-                  </span>
+                  </IconTile>
                   <span className="order-last flex min-w-0 basis-full flex-col gap-2 sm:order-none sm:basis-auto sm:flex-1">
                     <h2 className="font-days-one text-2xl text-foreground md:text-3xl">
                       {t(`${id}.title`)}

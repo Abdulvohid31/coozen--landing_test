@@ -121,6 +121,18 @@
         "mealPrep": {
           "title": "Meals for the week",
           "description": "Dishes cooked and portioned for several days ahead."
+        },
+        "homeworkHelp": {
+          "title": "Homework help",
+          "description": "Help your child with homework and getting ready for lessons."
+        },
+        "windowCleaning": {
+          "title": "Window cleaning",
+          "description": "Cleaning of windows, frames and sills inside an apartment or house."
+        },
+        "festiveMenu": {
+          "title": "Festive menu",
+          "description": "Dishes cooked for a family celebration or when you host guests."
         }
       }
     },

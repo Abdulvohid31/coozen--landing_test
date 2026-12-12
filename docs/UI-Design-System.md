@@ -65,6 +65,9 @@ governs how they are _built_.
   icon-tile cluster of the inner-page heroes (`card/PageHero.tsx`) and
   Coozin Edu; `ProgressSteps` (`card/`) fills its track as the reader
   scrolls. Icon tiles use the `tile-accent`/`tile-light` utilities.
+  `IconTile` (`ui-costom/`) is the tile of a card icon: the icon drifts on
+  its own and spins once in 3D when the pointer enters the nearest
+  `[data-icon-host]` card.
 - CSS and GSAP never animate the same element's transform: give GSAP its
   own wrapper layer.
 - **Respect `prefers-reduced-motion`**: GSAP code runs inside

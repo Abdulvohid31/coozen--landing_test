@@ -25,6 +25,9 @@ export const SERVICES: readonly Service[] = [
   { slug: "deepCleaning", categoryId: "cleaning" },
   { slug: "babysitting", categoryId: "childcare" },
   { slug: "mealPrep", categoryId: "cooking" },
+  { slug: "homeworkHelp", categoryId: "childcare" },
+  { slug: "windowCleaning", categoryId: "cleaning" },
+  { slug: "festiveMenu", categoryId: "cooking" },
 ];
 
 export function categoryTitleKey(id: ServiceCategory["id"]): string {
