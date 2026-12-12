@@ -9,4 +9,5 @@ export const siteConfig = {
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL,
   contactAddress: process.env.NEXT_PUBLIC_CONTACT_ADDRESS,
   telegramUrl: process.env.NEXT_PUBLIC_TELEGRAM_URL,
+  instagramUrl: process.env.NEXT_PUBLIC_INSTAGRAM_URL,
 } as const;
