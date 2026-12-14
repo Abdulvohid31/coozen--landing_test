@@ -1,9 +1,47 @@
+import {
+  BadgeCheck,
+  Briefcase,
+  CalendarClock,
+  GraduationCap,
+  UserPlus,
+} from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { submitPerformerApplication } from "@/app/[locale]/become-a-performer/actions";
+import type { FloatingTile } from "@/components/card/FloatingTiles";
+import FormVisual from "@/components/card/FormVisual";
 import PerformerApplicationForm from "@/components/card/PerformerApplicationForm";
 import Container from "@/components/ui-costom/container";
 import { Reveal } from "@/components/ui-costom/Reveal";
+
+const TILES: readonly FloatingTile[] = [
+  { icon: <UserPlus />, tone: "accent", x: 0.5, y: 0.46, size: 0.4, tilt: -6 },
+  { icon: <BadgeCheck />, tone: "light", x: 0.8, y: 0.2, size: 0.22, tilt: 10 },
+  {
+    icon: <Briefcase />,
+    tone: "accent",
+    x: 0.2,
+    y: 0.78,
+    size: 0.24,
+    tilt: -10,
+  },
+  {
+    icon: <GraduationCap />,
+    tone: "light",
+    x: 0.8,
+    y: 0.78,
+    size: 0.2,
+    tilt: 8,
+  },
+  {
+    icon: <CalendarClock />,
+    tone: "light",
+    x: 0.2,
+    y: 0.22,
+    size: 0.18,
+    tilt: -8,
+  },
+];
 
 export default function PerformerApplicationSection() {
   const t = useTranslations("becomePerformer.apply");
@@ -17,9 +55,12 @@ export default function PerformerApplicationSection() {
         >
           {t("title")}
         </h2>
-        <Reveal className="w-full max-w-2xl rounded-xl border border-border bg-card p-6 md:p-8">
-          <PerformerApplicationForm action={submitPerformerApplication} />
-        </Reveal>
+        <div className="grid items-center gap-6 md:grid-cols-5 md:gap-8">
+          <FormVisual tiles={TILES} />
+          <Reveal className="w-full rounded-xl border border-border bg-card p-6 md:col-span-3 md:p-8">
+            <PerformerApplicationForm action={submitPerformerApplication} />
+          </Reveal>
+        </div>
       </Container>
     </section>
   );

@@ -3,9 +3,8 @@ import { useTranslations } from "next-intl";
 
 import { submitFeedback } from "@/app/[locale]/actions";
 import FeedbackForm from "@/components/card/FeedbackForm";
-import FloatingTiles, {
-  type FloatingTile,
-} from "@/components/card/FloatingTiles";
+import type { FloatingTile } from "@/components/card/FloatingTiles";
+import FormVisual from "@/components/card/FormVisual";
 import Container from "@/components/ui-costom/container";
 import { Reveal } from "@/components/ui-costom/Reveal";
 
@@ -37,20 +36,7 @@ export default function FeedbackSection() {
           {t("title")}
         </h2>
         <div className="grid items-center gap-6 md:grid-cols-5 md:gap-8">
-          <div className="relative isolate overflow-hidden rounded-xl bg-secondary md:col-span-2">
-            <div
-              aria-hidden="true"
-              className="absolute inset-0 -z-10 bg-dot-grid mask-fade-edges"
-            />
-            <div
-              aria-hidden="true"
-              className="absolute inset-0 -z-10 bg-glow-primary"
-            />
-            <FloatingTiles
-              tiles={TILES}
-              className="aspect-video md:aspect-square"
-            />
-          </div>
+          <FormVisual tiles={TILES} />
           <Reveal className="w-full rounded-xl border border-border bg-card p-6 md:col-span-3 md:p-8">
             <FeedbackForm action={submitFeedback} />
           </Reveal>
